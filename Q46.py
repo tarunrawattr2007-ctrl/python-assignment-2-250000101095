@@ -1,0 +1,5 @@
+# Write a program to print numbers from 1 to 20 while skipping multiples of 3 using continue.
+for number in range(1, 21):
+    if number % 3 == 0:
+        continue
+    print(number)
